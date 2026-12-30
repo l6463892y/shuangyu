@@ -1,0 +1,11 @@
+{
+  "name": "shuangyu",
+  "version": "0.1.0",
+  "description": "Claude Code 中英双向翻译。中文提问，英文发送，中文阅读，随时切换中英对照。 | Write in Chinese, send in English, and read replies in Chinese or both languages.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "l6463892y"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/l6463892y/shuangyu"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "shuangyu",
+  "owner": {
+    "name": "l6463892y"
+  },
+  "description": "Shuangyu · Claude Code 中英双向翻译插件",
+  "plugins": [
+    {
+      "name": "shuangyu",
+      "source": "./",
+      "description": "Claude Code 中英双向翻译。中文提问，英文发送，中文阅读，随时切换中英对照。 | Write in Chinese, send in English, and read replies in Chinese or both languages."
+    }
+  ]
+}
